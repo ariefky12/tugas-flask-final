@@ -1,17 +1,103 @@
-<html>
+<!DOCTYPE html>
+<html lang="id">
 <head>
-   <title>Demo Text</title>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tugas Flask - Formulir Saya</title>
+   <style>
+      /* Mengatur latar belakang halaman dengan gradasi warna modern */
+      body {
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         background: linear-gradient(135deg, #6c5ce7, #a29bfe); /* Gradasi warna ungu estetik */
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         height: 100vh;
+         margin: 0;
+      }
+
+      /* Mengubah bentuk kotak formulir menjadi melengkung modern dan punya bayangan halus */
+      .form-box {
+         background-color: white;
+         padding: 35px;
+         border-radius: 16px; /* Sudut kotak melengkung halus */
+         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Efek bayangan */
+         width: 320px;
+      }
+
+      h2 {
+         margin-top: 0;
+         color: #2d3436;
+         text-align: center;
+         font-size: 24px;
+         margin-bottom: 25px;
+         font-weight: 700;
+      }
+
+      label {
+         font-weight: 600;
+         color: #636e72;
+         font-size: 14px;
+         display: block;
+         margin-bottom: 8px;
+      }
+
+      /* Mengubah bentuk kotak input teks */
+      input[type="text"] {
+         width: 100%;
+         padding: 12px;
+         margin-bottom: 20px;
+         border: 2px solid #eee;
+         border-radius: 8px; /* Kotak input agak bulat ujungnya */
+         box-sizing: border-box;
+         transition: 0.3s;
+         font-size: 14px;
+      }
+
+      /* Efek glowing warna ungu saat kotak input diklik */
+      input[type="text"]:focus {
+         border-color: #6c5ce7;
+         outline: none;
+         box-shadow: 0 0 8px rgba(108, 92, 231, 0.2);
+      }
+
+      /* Mengubah total tampilan tombol Kirim */
+      input[type="submit"] {
+         width: 100%;
+         background-color: #6c5ce7; /* Tombol warna ungu senada */
+         color: white;
+         border: none;
+         padding: 14px;
+         border-radius: 8px;
+         font-size: 16px;
+         font-weight: bold;
+         cursor: pointer;
+         transition: all 0.3s ease;
+      }
+
+      /* Efek saat tombol disentuh kursor (berubah warna agak gelap) */
+      input[type="submit"]:hover {
+         background-color: #5143d9;
+         transform: translateY(-1px); /* Tombol agak mengangkat sedikit saat disentuh */
+      }
+   </style>
 </head>
 <body>
-   <h2>Demo Text</h2>
-   
-   <form action="/" method="post">
-      Nama depan:<br />
-      <input type="text" name="namaDepan" size="25" /><br />
-      Nama belakang:<br />
-      <input type="text" name="namaBelakang" size="25" />
-      <p><input type="submit"  value="Kirim" /></p>
-   </form>
+
+   <div class="form-box">
+      <h2>Formulir Data</h2>
+      
+      <form action="/" method="post">
+         <label>Nama Depan</label>
+         <input type="text" name="namaDepan" placeholder="Masukkan nama depan Anda..." required />
+         
+         <label>Nama Belakang</label>
+         <input type="text" name="namaBelakang" placeholder="Masukkan nama belakang Anda..." required />
+         
+         <input type="submit" value="Kirim Data" />
+      </form>
+   </div>
    
 </body>
 </html>
+
